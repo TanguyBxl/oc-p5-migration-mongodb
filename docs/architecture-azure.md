@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Bénéfices métier du passage au Cloud pour le client
+## 1. Bénéfices métier du passage au Cloud 
 * **Haute disponibilité (SLA 99,99 %+) :** Réplication automatique des données sur plusieurs zones de disponibilité, éliminant le point de défaillance unique d'un serveur local.
 * **Scalabilité élastique :** Absorption transparente de la montée en charge (passage de 55 000 à plusieurs millions d'admissions) sans intervention matérielle.
 * **Sécurité et conformité médicale :** Chiffrement natif au repos (AES-256) et en transit (TLS 1.2+), contrôle d'accès par rôle (RBAC) et conformité aux normes de santé (**HIPAA**, **ISO 27001**, **HDS**).
